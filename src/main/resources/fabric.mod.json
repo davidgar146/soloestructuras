@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "soloestructuras",
+	"version": "${version}",
+	"name": "Solo Estructuras",
+	"description": "El mundo es vacio: solo generan las estructuras del juego.",
+	"authors": [
+		"Tu nombre"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/soloestructuras/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.Soloestructuras"
+		],
+		"client": [
+			"com.example.client.SoloestructurasClient"
+		]
+	},
+	"mixins": [
+		"soloestructuras.mixins.json",
+		{
+			"config": "soloestructuras.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
